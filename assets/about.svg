@@ -98,7 +98,7 @@
 <circle cx="230" cy="240" r="66" fill="#2e1065" stroke="#c084fc" stroke-width="2" filter="url(#glow)"/>
 <text x="230" y="262" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="58" fill="url(#text)">SS</text>
 <text x="230" y="350" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="28" fill="#f5f3ff">Saumyaranjan</text>
-<text x="230" y="378" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c4b5fd" letter-spacing="4">FULL-STACK DEVELOPER</text>
+<text x="230" y="378" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#c4b5fd" letter-spacing="1.5">SENIOR APPLICATION DEVELOPER</text>
 <line x1="110" y1="400" x2="350" y2="400" stroke="#7c3aed" stroke-opacity="0.6" stroke-dasharray="4 4"/>
 <text x="110" y="428" font-family="'Fira Code', Consolas, 'Courier New', monospace" font-size="12" fill="#e9d5ff">@swains313</text>
 <text x="350" y="428" text-anchor="end" font-family="'Fira Code', Consolas, 'Courier New', monospace" font-size="12" fill="#e9d5ff">BLR · IN</text>
@@ -113,8 +113,8 @@
 <text x="480" y="188" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="40" fill="url(#text)" filter="url(#glow)">From idea to production.</text>
 <g font-family="'Fira Code', Consolas, 'Courier New', monospace" font-size="15" fill="#c4b5fd">
   <text x="482" y="240"><tspan fill="#c084fc">const</tspan> <tspan fill="#f5f3ff">me</tspan> <tspan fill="#a78bfa">=</tspan> <tspan fill="#f5f3ff">{</tspan></text>
-  <text x="512" y="270"><tspan fill="#e879f9">role</tspan><tspan fill="#a78bfa">:</tspan>       <tspan fill="#86efac">"Full-Stack Developer"</tspan>,</text>
-  <text x="512" y="298"><tspan fill="#e879f9">workingAt</tspan><tspan fill="#a78bfa">:</tspan>  <tspan fill="#86efac">"InspironLabs Software Systems"</tspan>,</text>
+  <text x="512" y="270"><tspan fill="#e879f9">role</tspan><tspan fill="#a78bfa">:</tspan>       <tspan fill="#86efac">"Senior Application Developer"</tspan>,</text>
+  <text x="512" y="298"><tspan fill="#e879f9">workingAt</tspan><tspan fill="#a78bfa">:</tspan>  <tspan fill="#86efac">"HCLTech"</tspan>,</text>
   <text x="512" y="326"><tspan fill="#e879f9">location</tspan><tspan fill="#a78bfa">:</tspan>   <tspan fill="#86efac">"Bangalore, India"</tspan>,</text>
   <text x="512" y="354"><tspan fill="#e879f9">learning</tspan><tspan fill="#a78bfa">:</tspan>   [<tspan fill="#86efac">"Data Structures &amp; Algorithms"</tspan>],</text>
   <text x="512" y="382"><tspan fill="#e879f9">askMeAbout</tspan><tspan fill="#a78bfa">:</tspan> [<tspan fill="#86efac">"Node"</tspan>, <tspan fill="#86efac">"Express"</tspan>, <tspan fill="#86efac">"React"</tspan>, <tspan fill="#86efac">"Java"</tspan>],</text>

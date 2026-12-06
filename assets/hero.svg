@@ -116,16 +116,16 @@
 <circle cx="95" cy="86" r="1.2" fill="#f5e9ff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.9s" begin="2.9s" repeatCount="indefinite"/></circle>
 <circle cx="825" cy="32" r="1.2" fill="#f5e9ff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.5s" begin="0.3s" repeatCount="indefinite"/></circle>
 <circle cx="808" cy="108" r="0.8" fill="#f5e9ff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.8s" begin="3.0s" repeatCount="indefinite"/></circle>
-<text x="70" y="70" font-family="'Fira Code', Consolas, 'Courier New', monospace" font-size="13" fill="#a78bfa" letter-spacing="3">// HELLO WORLD · SWAINS313 · FULL-STACK</text>
+<text x="70" y="70" font-family="'Fira Code', Consolas, 'Courier New', monospace" font-size="13" fill="#a78bfa" letter-spacing="3">// HELLO WORLD · SWAINS313 · SENIOR APP DEV</text>
 <line x1="70" y1="86" x2="520" y2="86" stroke="#7c3aed" stroke-opacity="0.5"/>
 <text x="70" y="140" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#e9d5ff" letter-spacing="6">HI, I'M</text>
 <text x="66" y="215" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="68" fill="url(#text)" filter="url(#softglow)">Saumyaranjan Swain</text>
-<text x="70" y="262" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#d8b4fe">Full-Stack Developer <tspan fill="#7c3aed">✦</tspan> Node.js <tspan fill="#7c3aed">✦</tspan> React <tspan fill="#7c3aed">✦</tspan> Java</text>
+<text x="70" y="262" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#d8b4fe">Senior Application Developer <tspan fill="#7c3aed">✦</tspan> Node.js <tspan fill="#7c3aed">✦</tspan> React <tspan fill="#7c3aed">✦</tspan> Java</text>
 <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#f3e8ff">
   <rect x="70" y="285" width="170" height="30" rx="15" fill="#2e1065" stroke="#a855f7" stroke-opacity="0.6"/>
   <text x="155" y="305" text-anchor="middle">◉ Bangalore, India</text>
   <rect x="252" y="285" width="200" height="30" rx="15" fill="#2e1065" stroke="#a855f7" stroke-opacity="0.6"/>
-  <text x="352" y="305" text-anchor="middle">⚡ @ InspironLabs</text>
+  <text x="352" y="305" text-anchor="middle">⚡ @ HCLTech</text>
   <rect x="464" y="285" width="190" height="30" rx="15" fill="#2e1065" stroke="#a855f7" stroke-opacity="0.6"/>
   <text x="559" y="305" text-anchor="middle">✈ Dev who loves travel</text>
 </g>

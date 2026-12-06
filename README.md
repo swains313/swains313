@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Hi, I'm Saumyaranjan Swain — Full-Stack Developer" width="100%" />
+  <img src="./assets/hero.svg" alt="Hi, I'm Saumyaranjan Swain — Senior Application Developer at HCLTech" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=640&lines=Full-stack+developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Node.js+%7C+Express+%7C+React+%7C+Java;Currently+sharpening+my+DSA+skills;From+idea+to+production+%E2%9C%A6" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=640&lines=Senior+Application+Developer+%40+HCLTech;Full-stack+developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Node.js+%7C+Express+%7C+React+%7C+Java;Currently+sharpening+my+DSA+skills;From+idea+to+production+%E2%9C%A6" alt="Typing SVG" />
   </a>
 </p>
 
