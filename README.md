@@ -48,6 +48,7 @@
 
 <p align="center">
   <a href="mailto:swains313@gmail.com"><img src="https://img.shields.io/badge/Gmail-1a0b2e?style=for-the-badge&logo=gmail&logoColor=c084fc" alt="Gmail" /></a>
+  <a href="https://www.instagram.com/saumya.ranjan_/"><img src="https://img.shields.io/badge/Instagram-1a0b2e?style=for-the-badge&logo=instagram&logoColor=c084fc" alt="Instagram" /></a>
   <a href="https://github.com/swains313"><img src="https://img.shields.io/badge/GitHub-1a0b2e?style=for-the-badge&logo=github&logoColor=c084fc" alt="GitHub" /></a>
 </p>
 
