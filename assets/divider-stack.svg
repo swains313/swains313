@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#07020f"/><stop offset="0.55" stop-color="#140629"/><stop offset="1" stop-color="#2a0d52"/>
+</linearGradient>
+<radialGradient id="nebula" cx="0.7" cy="0.35" r="0.6">
+  <stop offset="0" stop-color="#9333ea" stop-opacity="0.55"/><stop offset="1" stop-color="#9333ea" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="nebula2" cx="0.15" cy="0.9" r="0.5">
+  <stop offset="0" stop-color="#c026d3" stop-opacity="0.35"/><stop offset="1" stop-color="#c026d3" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="text" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#e9d5ff"/><stop offset="1" stop-color="#c084fc"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#c084fc" stop-opacity="0.9"/><stop offset="0.5" stop-color="#7c3aed" stop-opacity="0.25"/><stop offset="1" stop-color="#e879f9" stop-opacity="0.8"/>
+</linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-20%" y="-50%" width="140%" height="200%">
+  <feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed" stop-opacity="0"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+<linearGradient id="lnr" x1="0" x2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></linearGradient>
+</defs>
+<line x1="60" y1="40.0" x2="433.0" y2="40.0" stroke="url(#ln)" stroke-width="1.5"/>
+<line x1="767.0" y1="40.0" x2="1140" y2="40.0" stroke="url(#lnr)" stroke-width="1.5"/>
+<circle cx="60" cy="40.0" r="6" fill="#e9d5ff" filter="url(#glow)"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="1140" cy="40.0" r="6" fill="#e9d5ff" filter="url(#glow)"><animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/></circle>
+<path d="M451.0,33.0 Q451.0,40.0 458.0,40.0 Q451.0,40.0 451.0,47.0 Q451.0,40.0 444.0,40.0 Q451.0,40.0 451.0,33.0Z" fill="#ffffff" filter="url(#glow)"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" begin="0s" repeatCount="indefinite"/></path><path d="M749.0,33.0 Q749.0,40.0 756.0,40.0 Q749.0,40.0 749.0,47.0 Q749.0,40.0 742.0,40.0 Q749.0,40.0 749.0,33.0Z" fill="#ffffff" filter="url(#glow)"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" begin="1.5s" repeatCount="indefinite"/></path>
+<text x="600.0" y="50.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="28" fill="url(#text)" filter="url(#glow)">Tech Stack &amp; Tools</text></svg>
