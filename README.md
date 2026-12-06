@@ -32,16 +32,11 @@
 <img src="./assets/divider-stats.svg" alt="GitHub Stats & Graphs" width="100%" />
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=swains313&show_icons=true&theme=radical&bg_color=0b0418&title_color=c084fc&icon_color=e879f9&text_color=e9d5ff&border_color=7c3aed&border_radius=14" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swains313&layout=compact&theme=radical&bg_color=0b0418&title_color=c084fc&text_color=e9d5ff&border_color=7c3aed&border_radius=14" alt="Top languages" />
+  <img src="./assets/generated/stats.svg" alt="GitHub stats and top languages" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=swains313&theme=radical&background=0b0418&ring=a855f7&fire=e879f9&currStreakLabel=c084fc&sideLabels=e9d5ff&dates=a78bfa&stroke=7c3aed&border=7c3aed&border_radius=14" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=swains313&bg_color=0b0418&color=e9d5ff&line=a855f7&point=e879f9&area=true&area_color=7c3aed&hide_border=false&radius=14&title_color=c084fc" alt="Contribution graph" />
+  <img src="./assets/generated/contributions.svg" alt="Contribution graph" width="100%" />
 </p>
 
 <img src="./assets/divider-connect.svg" alt="Connect" width="100%" />
